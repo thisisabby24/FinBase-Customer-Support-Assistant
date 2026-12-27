@@ -1,0 +1,171 @@
+.page {
+  max-width: 920px;
+  margin: 0 auto;
+  min-height: 100vh;
+  padding: 24px 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #1d4e89;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+h1 {
+  margin: 4px 0;
+  font-size: 1.8rem;
+  color: #0f2744;
+}
+
+.subtitle {
+  margin: 0;
+  color: #4b5d73;
+}
+
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.suggestions button,
+.ghost,
+.composer button {
+  border: 0;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.suggestions button {
+  background: #e8eef6;
+  color: #16375c;
+  padding: 8px 12px;
+}
+
+.ghost {
+  background: transparent;
+  color: #1d4e89;
+  border: 1px solid #c5d4e6;
+  padding: 8px 12px;
+}
+
+.chat {
+  flex: 1;
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid #d7e1ee;
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 420px;
+}
+
+.bubble {
+  max-width: 85%;
+  padding: 12px 14px;
+  border-radius: 14px;
+  line-height: 1.5;
+}
+
+.bubble p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.bubble.user {
+  align-self: flex-end;
+  background: #1d4e89;
+  color: white;
+}
+
+.bubble.assistant {
+  align-self: flex-start;
+  background: #f4f7fb;
+  color: #17324f;
+}
+
+.notice {
+  margin-top: 8px !important;
+  color: #8a4b08;
+  font-size: 0.9rem;
+}
+
+.sources {
+  margin-top: 12px;
+}
+
+.sources h2 {
+  margin: 0 0 8px;
+  font-size: 0.85rem;
+  color: #4b5d73;
+}
+
+.source-card {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  background: white;
+  border: 1px solid #d7e1ee;
+  border-radius: 10px;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  font-size: 0.88rem;
+}
+
+.composer {
+  display: flex;
+  gap: 8px;
+}
+
+.composer input {
+  flex: 1;
+  border: 1px solid #c5d4e6;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 1rem;
+}
+
+.composer button {
+  background: #1d4e89;
+  color: white;
+  padding: 0 18px;
+}
+
+.composer button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.loading,
+.error {
+  margin: 0;
+}
+
+.error {
+  color: #9b1c1c;
+}
+
+@media (max-width: 640px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .bubble {
+    max-width: 100%;
+  }
+}

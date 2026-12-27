@@ -1,0 +1,1883 @@
+{
+  "summary": {
+    "k": 5,
+    "num_questions": 28,
+    "num_answerable": 27,
+    "precision_at_k": 0.7037037037037037,
+    "recall_at_k": 1.0,
+    "mrr": 0.9629629629629629,
+    "answer_correctness": 1.0,
+    "citation_accuracy": 1.0,
+    "groundedness": 1.0,
+    "abstention_accuracy": 1.0
+  },
+  "retrieval": [
+    {
+      "id": "q01",
+      "question": "What is the minimum fixed deposit amount?",
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_1.pdf",
+          "page": 9,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q009: What is the maximum amount I can deposit in a single Fixed Deposit? (Wealth product query 9)",
+          "distance": 0.3283579349517822
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 2,
+          "section": "Section 2: Premature Liquidation and Penalties",
+          "distance": 0.4157882332801819
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 1,
+          "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+          "distance": 0.4355546236038208
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 8,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q002: What penalty is charged if I break my Fixed Deposit before maturity? (Wealth product query 2)",
+          "distance": 0.5044006705284119
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 8,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+          "distance": 0.46217215061187744
+        }
+      ]
+    },
+    {
+      "id": "q02",
+      "question": "What is the interest rate for senior citizens on a 1-year Fixed Deposit?",
+      "precision_at_k": 0.8,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_1.pdf",
+          "page": 8,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q001: What is the interest rate for senior citizens on a 1-year Fixed Deposit? (Wealth product query 1)",
+          "distance": 0.29888588190078735
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 2,
+          "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+          "distance": 0.26580744981765747
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 1,
+          "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+          "distance": 0.3529120683670044
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 8,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q002: What penalty is charged if I break my Fixed Deposit before maturity? (Wealth product query 2)",
+          "distance": 0.5144333839416504
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 2,
+          "section": "Section 2: Premature Liquidation and Penalties",
+          "distance": 0.5106508731842041
+        }
+      ]
+    },
+    {
+      "id": "q03",
+      "question": "What penalty is charged if I break my Fixed Deposit before maturity?",
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_1.pdf",
+          "page": 8,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q002: What penalty is charged if I break my Fixed Deposit before maturity? (Wealth product query 2)",
+          "distance": 0.22200548648834229
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 2,
+          "section": "Section 2: Premature Liquidation and Penalties",
+          "distance": 0.338991641998291
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 6,
+          "section": "Section 14: Wealth Portfolio Risk & Asset Management Standards 14",
+          "distance": 0.5172641277313232
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 1,
+          "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+          "distance": 0.5568804740905762
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 9,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q009: What is the maximum amount I can deposit in a single Fixed Deposit? (Wealth product query 9)",
+          "distance": 0.567520797252655
+        }
+      ]
+    },
+    {
+      "id": "q04",
+      "question": "Does FinBase offer cryptocurrency trading like Bitcoin or Ethereum?",
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_1.pdf",
+          "page": 9,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q006: Does FinBase offer cryptocurrency trading like Bitcoin or Ethereum? (Wealth product query 6)",
+          "distance": 0.1726941466331482
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 8,
+          "section": "Section 22: Explicit Product Exclusions & Unsupported Services Policy",
+          "distance": 0.39921116828918457
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 9,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q008: Does FinBase give intraday stock market tips or options trading advice? (Wealth product query 8)",
+          "distance": 0.5345529317855835
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 21,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+          "distance": 0.5076366662979126
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 2,
+          "section": "Section 5: FinBase Wealth \u2014 24K Digital Gold and Silver",
+          "distance": 0.57277512550354
+        }
+      ]
+    },
+    {
+      "id": "q05",
+      "question": "What is the maximum amount I can deposit in a single Fixed Deposit?",
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_1.pdf",
+          "page": 9,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q009: What is the maximum amount I can deposit in a single Fixed Deposit? (Wealth product query 9)",
+          "distance": 0.19886773824691772
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 10,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q010: What is the maximum limit for a single UPI payment? (Payment incident case 10)",
+          "distance": 0.48362231254577637
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 2,
+          "section": "Section 2: Premature Liquidation and Penalties",
+          "distance": 0.4870617985725403
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 6,
+          "section": "Section 14: Wealth Portfolio Risk & Asset Management Standards 14",
+          "distance": 0.47070497274398804
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 8,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q002: What penalty is charged if I break my Fixed Deposit before maturity? (Wealth product query 2)",
+          "distance": 0.5168263912200928
+        }
+      ]
+    },
+    {
+      "id": "q06",
+      "question": "What is the standard daily transaction limit for UPI payments?",
+      "precision_at_k": 0.8,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": [
+        {
+          "pdf": "sample_4.pdf",
+          "page": 10,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q006: What is the daily transaction limit for UPI payments? (Operational inquiry 6)",
+          "distance": 0.16767776012420654
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 9,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q004: What is the standard daily transaction limit for UPI payments? (Payment incident case 4)",
+          "distance": 0.17277705669403076
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 10,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q010: What is the maximum limit for a single UPI payment? (Payment incident case 10)",
+          "distance": 0.30364829301834106
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 1,
+          "section": "Section 1: UPI Limits and 24-Hour Security Cooling Period",
+          "distance": 0.32089662551879883
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 9,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q003: What is the UPI transfer limit during the first 24 hours of resetting my PIN? (Payment incident case 3)",
+          "distance": 0.4190174341201782
+        }
+      ]
+    },
+    {
+      "id": "q07",
+      "question": "What is the UPI transfer limit during the first 24 hours of resetting my PIN?",
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_2.pdf",
+          "page": 9,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q003: What is the UPI transfer limit during the first 24 hours of resetting my PIN? (Payment incident case 3)",
+          "distance": 0.19758343696594238
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 1,
+          "section": "Section 1: UPI Limits and 24-Hour Security Cooling Period",
+          "distance": 0.3575741648674011
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 9,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q004: What is the standard daily transaction limit for UPI payments? (Payment incident case 4)",
+          "distance": 0.4571658968925476
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 10,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q006: What is the daily transaction limit for UPI payments? (Operational inquiry 6)",
+          "distance": 0.4655725955963135
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 10,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q010: What is the maximum limit for a single UPI payment? (Payment incident case 10)",
+          "distance": 0.5047875046730042
+        }
+      ]
+    },
+    {
+      "id": "q08",
+      "question": "My UPI transaction failed but money was deducted. When will I receive a refund?",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_2.pdf",
+          "page": 9,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q001: My UPI transaction failed but money was deducted. When will I receive a refund? (Payment incident case",
+          "distance": 0.21335744857788086
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 10,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q008: Why did my UPI payment fail with response code U69? (Payment incident case 8)",
+          "distance": 0.44810670614242554
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 9,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q002: What compensation is payable if my failed transaction refund is delayed? (Payment incident case 2)",
+          "distance": 0.4785361886024475
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 2,
+          "section": "Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+          "distance": 0.5361255407333374
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 10,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q007: Can I cancel a completed UPI payment? (Payment incident case 7)",
+          "distance": 0.49661004543304443
+        }
+      ]
+    },
+    {
+      "id": "q09",
+      "question": "Does FinBase charge any fee for UPI transactions?",
+      "precision_at_k": 0.2,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_2.pdf",
+          "page": 10,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q009: Does FinBase charge any fee for UPI transactions? (Payment incident case 9)",
+          "distance": 0.15908175706863403
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 10,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q003: Does the FinBase Neo card have any annual or joining fees? (Card operational case 3)",
+          "distance": 0.420521080493927
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 10,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q006: What is the foreign currency markup fee on the FinBase Metal card? (Card operational case 6)",
+          "distance": 0.44816863536834717
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 2,
+          "section": "Section 1: Introduction and Card Tiers Overview",
+          "distance": 0.48861873149871826
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 11,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q009: What is the cash withdrawal fee from ATMs using a FinBase credit card? (Card operational case 9)",
+          "distance": 0.45260924100875854
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "question": "How long before a failed UPI payment is returned to my account?",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_2.pdf",
+          "page": 9,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q001: My UPI transaction failed but money was deducted. When will I receive a refund? (Payment incident case",
+          "distance": 0.324021577835083
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 2,
+          "section": "Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+          "distance": 0.4872056245803833
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 10,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q008: Why did my UPI payment fail with response code U69? (Payment incident case 8)",
+          "distance": 0.4451836943626404
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 9,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q002: What compensation is payable if my failed transaction refund is delayed? (Payment incident case 2)",
+          "distance": 0.49741852283477783
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 10,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q007: Can I cancel a completed UPI payment? (Payment incident case 7)",
+          "distance": 0.4800471067428589
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "question": "What cashback does the FinBase Neo Credit Card offer?",
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_3.pdf",
+          "page": 1,
+          "section": "Section 1: Introduction and Card Tiers Overview",
+          "distance": 0.27723681926727295
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 10,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q003: Does the FinBase Neo card have any annual or joining fees? (Card operational case 3)",
+          "distance": 0.4007532596588135
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 11,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q009: What is the cash withdrawal fee from ATMs using a FinBase credit card? (Card operational case 9)",
+          "distance": 0.4495807886123657
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 21,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+          "distance": 0.4372580051422119
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 9,
+          "section": "Section 21: Master Schedule of Credit Card Fees and Penalties",
+          "distance": 0.45151281356811523
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "question": "What is the foreign currency markup on the FinBase Luxe card?",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_3.pdf",
+          "page": 9,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q001: What is the foreign currency markup on the FinBase Luxe card? (Card operational case 1)",
+          "distance": 0.1722312569618225
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 10,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q006: What is the foreign currency markup fee on the FinBase Metal card? (Card operational case 6)",
+          "distance": 0.2850257158279419
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 21,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+          "distance": 0.3128460645675659
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 2,
+          "section": "Section 1: Introduction and Card Tiers Overview",
+          "distance": 0.32901501655578613
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 9,
+          "section": "Section 21: Master Schedule of Credit Card Fees and Penalties",
+          "distance": 0.5299234390258789
+        }
+      ]
+    },
+    {
+      "id": "q13",
+      "question": "What is the foreign currency markup fee on the FinBase Metal card?",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_3.pdf",
+          "page": 10,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q006: What is the foreign currency markup fee on the FinBase Metal card? (Card operational case 6)",
+          "distance": 0.13404029607772827
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 9,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q001: What is the foreign currency markup on the FinBase Luxe card? (Card operational case 1)",
+          "distance": 0.20379644632339478
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 21,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+          "distance": 0.248940110206604
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 2,
+          "section": "Section 1: Introduction and Card Tiers Overview",
+          "distance": 0.2712821960449219
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 9,
+          "section": "Section 21: Master Schedule of Credit Card Fees and Penalties",
+          "distance": 0.4310622215270996
+        }
+      ]
+    },
+    {
+      "id": "q14",
+      "question": "How is the Minimum Amount Due calculated on a FinBase credit card?",
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_3.pdf",
+          "page": 11,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q008: How is the Minimum Amount Due (MAD) calculated? (Card operational case 8)",
+          "distance": 0.3877609968185425
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 11,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q009: What is the cash withdrawal fee from ATMs using a FinBase credit card? (Card operational case 9)",
+          "distance": 0.4406931400299072
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 2,
+          "section": "Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD)",
+          "distance": 0.46804046630859375
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q007: What is the minimum credit score required by FinBase for personal loans? (Operational case 7)",
+          "distance": 0.4446594715118408
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 21,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+          "distance": 0.46035832166671753
+        }
+      ]
+    },
+    {
+      "id": "q15",
+      "question": "What is the minimum balance required for a FinBase Digital Savings Account?",
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_4.pdf",
+          "page": 9,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q001: What is the minimum balance required for a FinBase Digital Savings Account? (Operational inquiry 1)",
+          "distance": 0.17208600044250488
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 1,
+          "section": "Section 1: Account Features and Minimum Balance Terms",
+          "distance": 0.18547552824020386
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q007: What is the minimum credit score required by FinBase for personal loans? (Operational case 7)",
+          "distance": 0.4207729697227478
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 9,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q005: What is the minimum amount to buy digital gold on FinBase? (Wealth product query 5)",
+          "distance": 0.4365520477294922
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 2,
+          "section": "Section 5: FinBase Wealth \u2014 24K Digital Gold and Silver",
+          "distance": 0.4401712417602539
+        }
+      ]
+    },
+    {
+      "id": "q16",
+      "question": "What interest rate do I get if my savings account balance is 5,00,000?",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_4.pdf",
+          "page": 9,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q002: What interest rate do I get if my account balance is \u20b95,00,000? (Operational inquiry 2)",
+          "distance": 0.3274911642074585
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 9,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q003: What is the maximum interest rate offered on savings accounts? (Operational inquiry 3)",
+          "distance": 0.4083443880081177
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 2,
+          "section": "Section 2: Tiered Savings Account Interest Rate Slabs",
+          "distance": 0.43658244609832764
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 9,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q001: What is the minimum balance required for a FinBase Digital Savings Account? (Operational inquiry 1)",
+          "distance": 0.513520359992981
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 10,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q007: When is savings account interest credited? (Operational inquiry 7)",
+          "distance": 0.5102477073669434
+        }
+      ]
+    },
+    {
+      "id": "q17",
+      "question": "Are IMPS or NEFT fund transfers chargeable?",
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_4.pdf",
+          "page": 9,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q005: Are IMPS or NEFT fund transfers chargeable? (Operational inquiry 5)",
+          "distance": 0.1372983455657959
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 2,
+          "section": "Section 3: Electronic Fund Transfer Limits & Charges",
+          "distance": 0.5068526268005371
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 9,
+          "section": "Section 21: Master Schedule of Savings Account Charges",
+          "distance": 0.4992644786834717
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 10,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q009: Does FinBase charge any fee for UPI transactions? (Payment incident case 9)",
+          "distance": 0.6004713773727417
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 1,
+          "section": "Document Header",
+          "distance": 0.6296246647834778
+        }
+      ]
+    },
+    {
+      "id": "q18",
+      "question": "What is the cost of a physical debit card?",
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.5,
+      "retrieved": [
+        {
+          "pdf": "sample_4.pdf",
+          "page": 10,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q008: What is the cost of the virtual debit card? (Operational inquiry 8)",
+          "distance": 0.33723771572113037
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 10,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q009: Can I request a physical debit card? (Operational inquiry 9)",
+          "distance": 0.42684483528137207
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 8,
+          "section": "Section 21: Master Schedule of Savings Account Charges",
+          "distance": 0.5745917558670044
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 11,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q009: What is the cash withdrawal fee from ATMs using a FinBase credit card? (Card operational case 9)",
+          "distance": 0.5568991899490356
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 22,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+          "distance": 0.5382797718048096
+        }
+      ]
+    },
+    {
+      "id": "q19",
+      "question": "What is the foreclosure charge if I close my personal loan in 18 months?",
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_5.pdf",
+          "page": 9,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q001: What is the foreclosure charge if I close my personal loan in 18 months? (Operational case 1)",
+          "distance": 0.20212006568908691
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 9,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q002: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 2)",
+          "distance": 0.22823864221572876
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q003: Can I close my personal loan within 3 months of getting it? (Operational case 3)",
+          "distance": 0.3398544192314148
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 3,
+          "section": "Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines",
+          "distance": 0.4371734857559204
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 3,
+          "section": "Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines",
+          "distance": 0.5957729816436768
+        }
+      ]
+    },
+    {
+      "id": "q20",
+      "question": "What is the foreclosure charge if I close my personal loan after 26 months?",
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_5.pdf",
+          "page": 9,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q002: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 2)",
+          "distance": 0.22028303146362305
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 9,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q001: What is the foreclosure charge if I close my personal loan in 18 months? (Operational case 1)",
+          "distance": 0.25492537021636963
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q003: Can I close my personal loan within 3 months of getting it? (Operational case 3)",
+          "distance": 0.34445488452911377
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 3,
+          "section": "Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines",
+          "distance": 0.4712291955947876
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 3,
+          "section": "Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines",
+          "distance": 0.5553596019744873
+        }
+      ]
+    },
+    {
+      "id": "q21",
+      "question": "Can I close my personal loan within 3 months of getting it?",
+      "precision_at_k": 0.8,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q003: Can I close my personal loan within 3 months of getting it? (Operational case 3)",
+          "distance": 0.172710120677948
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 9,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q002: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 2)",
+          "distance": 0.429044246673584
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 9,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q001: What is the foreclosure charge if I close my personal loan in 18 months? (Operational case 1)",
+          "distance": 0.4525033235549927
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 3,
+          "section": "Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines",
+          "distance": 0.552270233631134
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 3,
+          "section": "Section 6: Prepayment, Part-Payment, and Foreclosure Guidelines",
+          "distance": 0.5995424389839172
+        }
+      ]
+    },
+    {
+      "id": "q22",
+      "question": "What is the minimum credit score required by FinBase for personal loans?",
+      "precision_at_k": 0.8,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q007: What is the minimum credit score required by FinBase for personal loans? (Operational case 7)",
+          "distance": 0.16497033834457397
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q008: What is the maximum personal loan amount available at FinBase? (Operational case 8)",
+          "distance": 0.36395716667175293
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 2,
+          "section": "Section 2: Borrower Eligibility Criteria",
+          "distance": 0.4059302806854248
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q006: What is the minimum monthly income to qualify for a salaried personal loan? (Operational case 6)",
+          "distance": 0.4206899404525757
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 1,
+          "section": "Section 1: Executive Summary & Objective",
+          "distance": 0.4679604768753052
+        }
+      ]
+    },
+    {
+      "id": "q23",
+      "question": "What processing fee is charged on personal loan approval?",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_5.pdf",
+          "page": 11,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q010: What processing fee is charged on loan approval? (Operational case 10)",
+          "distance": 0.28633105754852295
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 2,
+          "section": "Section 4: Interest Rate Mechanics & Processing Fees",
+          "distance": 0.3919452428817749
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q004: How much part-prepayment can I make without paying any fee? (Operational case 4)",
+          "distance": 0.48794645071029663
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 9,
+          "section": "Section 21: Master Schedule of Personal Loan Fees and Charges",
+          "distance": 0.5319408178329468
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 9,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q002: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 2)",
+          "distance": 0.5448923110961914
+        }
+      ]
+    },
+    {
+      "id": "q24",
+      "question": "What are the operating hours for Video KYC agents?",
+      "precision_at_k": 0.8,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_6.pdf",
+          "page": 8,
+          "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) | Q002: What are the operating hours for Video KYC agents? (Security case 2)",
+          "distance": 0.14610660076141357
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 2,
+          "section": "Section 3: Video KYC Process, Timings, and Prerequisites",
+          "distance": 0.3187859058380127
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 8,
+          "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) | Q001: What documents are required to complete Video KYC verification? (Security case 1)",
+          "distance": 0.5582153797149658
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 9,
+          "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) | Q008: Can I complete Video KYC using a scanned soft copy of my PAN card? (Security case 8)",
+          "distance": 0.5661898851394653
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 1,
+          "section": "Document Header",
+          "distance": 0.5340189933776855
+        }
+      ]
+    },
+    {
+      "id": "q25",
+      "question": "What Officially Valid Documents are accepted for KYC?",
+      "precision_at_k": 0.8,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_6.pdf",
+          "page": 9,
+          "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) | Q006: What Officially Valid Documents (OVD) are accepted for KYC? (Security case 6)",
+          "distance": 0.28817570209503174
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 8,
+          "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) | Q001: What documents are required to complete Video KYC verification? (Security case 1)",
+          "distance": 0.34243911504745483
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 2,
+          "section": "Section 2: Officially Valid Documents (OVD) Accepted",
+          "distance": 0.3887997269630432
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 1,
+          "section": "Document Header",
+          "distance": 0.4016544818878174
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 25,
+          "section": "Section KYC-EXT-001: Extended Operational Protocol 1",
+          "distance": 0.4837944507598877
+        }
+      ]
+    },
+    {
+      "id": "q26",
+      "question": "What is the customer liability if fraud is reported within 3 days?",
+      "precision_at_k": 0.4,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_6.pdf",
+          "page": 8,
+          "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) | Q004: What is the customer liability policy if fraud is reported within 3 days? (Security case 4)",
+          "distance": 0.2264881134033203
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 2,
+          "section": "Section 5: Electronic Fraud & Zero Liability Policy",
+          "distance": 0.4421541094779968
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 2,
+          "section": "Section 3: Merchant Disputes, Chargebacks, and Provisional Credit",
+          "distance": 0.5078107714653015
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 16,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+          "distance": 0.49953627586364746
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 15,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+          "distance": 0.5215533971786499
+        }
+      ]
+    },
+    {
+      "id": "q27",
+      "question": "When is Two-Factor Authentication mandatory?",
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "retrieved": [
+        {
+          "pdf": "sample_6.pdf",
+          "page": 9,
+          "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) | Q010: When is Two-Factor Authentication (2FA) mandatory? (Security case 10)",
+          "distance": 0.23683679103851318
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 4,
+          "section": "Section 12: Information Security Architecture & Telemetry Standards 12",
+          "distance": 0.5553751587867737
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 3,
+          "section": "Section 7: Information Security Architecture & Telemetry Standards 7",
+          "distance": 0.5944830775260925
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 8,
+          "section": "Section 20: Information Security Architecture & Telemetry Standards 20",
+          "distance": 0.6296441555023193
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 4,
+          "section": "Section 10: Information Security Architecture & Telemetry Standards 10",
+          "distance": 0.6307312250137329
+        }
+      ]
+    },
+    {
+      "id": "q28",
+      "question": "Does FinBase provide a home loan with a 30-year tenure?",
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "reciprocal_rank": null,
+      "retrieved": [
+        {
+          "pdf": "sample_5.pdf",
+          "page": 11,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q009: What are the available loan repayment tenures? (Operational case 9)",
+          "distance": 0.3433203101158142
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 1,
+          "section": "Section 1: Executive Summary & Objective",
+          "distance": 0.49900221824645996
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 8,
+          "section": "Section 22: Explicit Product Exclusions & Unsupported Services Policy",
+          "distance": 0.4943298101425171
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 2,
+          "section": "Section 2: Borrower Eligibility Criteria",
+          "distance": 0.5077983736991882
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 9,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q006: Does FinBase offer cryptocurrency trading like Bitcoin or Ethereum? (Wealth product query 6)",
+          "distance": 0.5091307163238525
+        }
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "id": "q01",
+      "question": "What is the minimum fixed deposit amount?",
+      "answer": "The minimum fixed deposit amount is **\u20b91,000**.\n\nYou can book a Fixed Deposit up to a maximum of **\u20b950,00,000 (50 Lakhs)** per booking.\n\n**Additional Key Details:**\n*   **Premature Withdrawal:** You may break the FD at any time through the FinBase App.\n*   **Penalty:** A **1.00%** penalty is deducted from the contracted interest rate for the period the FD remained open.\n*   **Zero Interest Rule:** If the FD is closed within **7 days** of booking, **zero interest** is payable under RBI regulations.\n*   **Interest Rates:** Rates vary by tenure and customer type (Regular vs. Senior Citizen 60+). For example, deposits from 7 days to 180 days earn **5.50% p.a.** for Regular Customers and **6.00% p.a.** for Senior Citizens.",
+      "sources": [
+        {
+          "pdf": "sample_1.pdf",
+          "page": 9,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q009: What is the maximum amount I can deposit in a single Fixed Deposit? (Wealth product query 9)",
+          "title": "FinBase Fixed Deposits & Wealth Products Master Guidelines"
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 2,
+          "section": "Section 2: Premature Liquidation and Penalties",
+          "title": "FinBase Fixed Deposits & Wealth Products Master Guidelines"
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 1,
+          "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+          "title": "FinBase Fixed Deposits & Wealth Products Master Guidelines"
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 8,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q002: What penalty is charged if I break my Fixed Deposit before maturity? (Wealth product query 2)",
+          "title": "FinBase Fixed Deposits & Wealth Products Master Guidelines"
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 8,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100)",
+          "title": "FinBase Fixed Deposits & Wealth Products Master Guidelines"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q02",
+      "question": "What is the interest rate for senior citizens on a 1-year Fixed Deposit?",
+      "answer": "For senior citizens aged 60 and above, the interest rate on a 1-year Fixed Deposit is **8.00% p.a.**\n\nThis rate is calculated as an additional **0.50% p.a.** over the regular rate of 7.50% p.a. The interest is compounded quarterly.",
+      "sources": [
+        {
+          "pdf": "sample_1.pdf",
+          "page": 8,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q001: What is the interest rate for senior citizens on a 1-year Fixed Deposit? (Wealth product query 1)",
+          "title": "FinBase Fixed Deposits & Wealth Products Master Guidelines"
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 2,
+          "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+          "title": "FinBase Fixed Deposits & Wealth Products Master Guidelines"
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 1,
+          "section": "Section 1: Fixed Deposit Tenures, Interest Rates, and Senior Citizen Advantage",
+          "title": "FinBase Fixed Deposits & Wealth Products Master Guidelines"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q03",
+      "question": "What penalty is charged if I break my Fixed Deposit before maturity?",
+      "answer": "If you break your Fixed Deposit before maturity, a penalty of **1.00%** is deducted from the applicable interest rate for the period the deposit actually ran.\n\nHowever, if the Fixed Deposit is closed within **7 days** from the booking date, **zero interest** is payable under RBI regulations.",
+      "sources": [
+        {
+          "pdf": "sample_1.pdf",
+          "page": 8,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q002: What penalty is charged if I break my Fixed Deposit before maturity? (Wealth product query 2)",
+          "title": "FinBase Fixed Deposits & Wealth Products Master Guidelines"
+        },
+        {
+          "pdf": "sample_1.pdf",
+          "page": 2,
+          "section": "Section 2: Premature Liquidation and Penalties",
+          "title": "FinBase Fixed Deposits & Wealth Products Master Guidelines"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q04",
+      "question": "Does FinBase offer cryptocurrency trading like Bitcoin or Ethereum?",
+      "answer": "No, FinBase does not offer cryptocurrency trading, Bitcoin wallets, or virtual digital asset exchange services. This is explicitly stated in Section 22 of the Explicit Product Exclusions & Unsupported Services Policy to prevent customer confusion and combat financial scams.",
+      "sources": [
+        {
+          "pdf": "sample_1.pdf",
+          "page": 9,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q006: Does FinBase offer cryptocurrency trading like Bitcoin or Ethereum? (Wealth product query 6)",
+          "title": "FinBase Fixed Deposits & Wealth Products Master Guidelines"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q05",
+      "question": "What is the maximum amount I can deposit in a single Fixed Deposit?",
+      "answer": "The maximum amount you can deposit in a single Fixed Deposit is **\u20b950,00,000 (50 Lakhs)**.\n\nThis limit applies per single booking under the Wealth product guidelines (Clause WLTH-POL-009).",
+      "sources": [
+        {
+          "pdf": "sample_1.pdf",
+          "page": 9,
+          "section": "Section 23: Fixed Deposits & Wealth FAQ Directory (Items 1 - 100) | Q009: What is the maximum amount I can deposit in a single Fixed Deposit? (Wealth product query 9)",
+          "title": "FinBase Fixed Deposits & Wealth Products Master Guidelines"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q06",
+      "question": "What is the standard daily transaction limit for UPI payments?",
+      "answer": "The standard daily UPI transaction limit is **\u20b91,00,000** or a maximum of **20 outbound transactions** per rolling 24-hour window.\n\nHowever, if you have **reset your UPI PIN** or linked a new bank account, a security cooling period applies:\n*   **First 24 hours:** Outward payments are restricted to a maximum cumulative limit of **\u20b95,000**.\n*   **After 24 hours:** The full \u20b91,00,000 daily limit automatically unlocks.",
+      "sources": [
+        {
+          "pdf": "sample_4.pdf",
+          "page": 10,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q006: What is the daily transaction limit for UPI payments? (Operational inquiry 6)",
+          "title": "FinBase Digital Savings Accounts & Banking Operations Manual"
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 9,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q004: What is the standard daily transaction limit for UPI payments? (Payment incident case 4)",
+          "title": "FinBase Payments, UPI & Refund Settlement SOP"
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 10,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q010: What is the maximum limit for a single UPI payment? (Payment incident case 10)",
+          "title": "FinBase Payments, UPI & Refund Settlement SOP"
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 1,
+          "section": "Section 1: UPI Limits and 24-Hour Security Cooling Period",
+          "title": "FinBase Payments, UPI & Refund Settlement SOP"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q07",
+      "question": "What is the UPI transfer limit during the first 24 hours of resetting my PIN?",
+      "answer": "During the first 24 hours after resetting your UPI PIN, outward UPI payments are restricted to a maximum cumulative limit of **\u20b95,000**.\n\nThis security cooling period is enforced by NPCI protocols. The full standard daily limit of **\u20b91,00,000** automatically unlocks exactly 24 hours after the PIN reset.",
+      "sources": [
+        {
+          "pdf": "sample_2.pdf",
+          "page": 9,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q003: What is the UPI transfer limit during the first 24 hours of resetting my PIN? (Payment incident case 3)",
+          "title": "FinBase Payments, UPI & Refund Settlement SOP"
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 1,
+          "section": "Section 1: UPI Limits and 24-Hour Security Cooling Period",
+          "title": "FinBase Payments, UPI & Refund Settlement SOP"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q08",
+      "question": "My UPI transaction failed but money was deducted. When will I receive a refund?",
+      "answer": "If your UPI transaction failed but money was deducted, the funds will be automatically credited back to your account within **T+2 business days** (where T is the transaction date).\n\nIf the auto-reversal takes longer than T+2 business days, FinBase compensates you **\u20b9100 per calendar day** of delay, deposited directly into your account.",
+      "sources": [
+        {
+          "pdf": "sample_2.pdf",
+          "page": 9,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q001: My UPI transaction failed but money was deducted. When will I receive a refund? (Payment incident case",
+          "title": "FinBase Payments, UPI & Refund Settlement SOP"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q09",
+      "question": "Does FinBase charge any fee for UPI transactions?",
+      "answer": "No, FinBase does not charge any fee for peer-to-peer (P2P) or merchant (P2M) UPI transactions.\n\n*   **Fee Structure:** Zero fee for all UPI transactions.\n*   **Reconciliation:** Auto-reconciled under batch job PAY-REC-0009.\n*   **Verification:** Uses the NPCI Universal Transaction Reference (UTR) 12-digit key.\n*   **Dispute Turnaround:** 48 business hours.",
+      "sources": [
+        {
+          "pdf": "sample_2.pdf",
+          "page": 10,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q009: Does FinBase charge any fee for UPI transactions? (Payment incident case 9)",
+          "title": "FinBase Payments, UPI & Refund Settlement SOP"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q10",
+      "question": "How long before a failed UPI payment is returned to my account?",
+      "answer": "If money has been debited from your account but the UPI transaction failed, the funds will be automatically credited back within **T+2 business days** (where T is the transaction date).\n\nThis auto-reversal applies to failed transactions under RBI and NPCI guidelines. If the reversal takes longer than T+2 business days, FinBase compensates you with **\u20b9100 per calendar day** of delay, deposited directly into your account.",
+      "sources": [
+        {
+          "pdf": "sample_2.pdf",
+          "page": 9,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q001: My UPI transaction failed but money was deducted. When will I receive a refund? (Payment incident case",
+          "title": "FinBase Payments, UPI & Refund Settlement SOP"
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 2,
+          "section": "Section 2: Failed Transactions and Auto-Reversal Turnaround Time (TAT)",
+          "title": "FinBase Payments, UPI & Refund Settlement SOP"
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 10,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q008: Why did my UPI payment fail with response code U69? (Payment incident case 8)",
+          "title": "FinBase Payments, UPI & Refund Settlement SOP"
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 9,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q002: What compensation is payable if my failed transaction refund is delayed? (Payment incident case 2)",
+          "title": "FinBase Payments, UPI & Refund Settlement SOP"
+        },
+        {
+          "pdf": "sample_2.pdf",
+          "page": 10,
+          "section": "Section 23: Payments & UPI FAQ Directory (Items 1 - 100) | Q007: Can I cancel a completed UPI payment? (Payment incident case 7)",
+          "title": "FinBase Payments, UPI & Refund Settlement SOP"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q11",
+      "question": "What cashback does the FinBase Neo Credit Card offer?",
+      "answer": "The FinBase Neo Credit Card offers a flat **1.0% unlimited cashback** on all eligible retail POS and online e-commerce transactions.\n\n**Exclusions:**\nCashback is **not** earned on:\n*   Fuel purchases\n*   Wallet reload transactions\n*   Cash withdrawals\n*   Government utility payments",
+      "sources": [
+        {
+          "pdf": "sample_3.pdf",
+          "page": 1,
+          "section": "Section 1: Introduction and Card Tiers Overview",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 10,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q003: Does the FinBase Neo card have any annual or joining fees? (Card operational case 3)",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 11,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q009: What is the cash withdrawal fee from ATMs using a FinBase credit card? (Card operational case 9)",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 21,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 9,
+          "section": "Section 21: Master Schedule of Credit Card Fees and Penalties",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q12",
+      "question": "What is the foreign currency markup on the FinBase Luxe card?",
+      "answer": "The foreign currency markup fee on the FinBase Luxe card is **1.50% + GST** on all international transactions.\n\nThis rate applies to all Neo, Luxe, and Metal cardholders under the standard agreement.",
+      "sources": [
+        {
+          "pdf": "sample_3.pdf",
+          "page": 9,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q001: What is the foreign currency markup on the FinBase Luxe card? (Card operational case 1)",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 10,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q006: What is the foreign currency markup fee on the FinBase Metal card? (Card operational case 6)",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 21,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 2,
+          "section": "Section 1: Introduction and Card Tiers Overview",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q13",
+      "question": "What is the foreign currency markup fee on the FinBase Metal card?",
+      "answer": "The foreign currency markup fee on the FinBase Metal card is **1.00% + GST** on all international and foreign currency transactions.\n\nThis rate is lower than the industry standard of 3.50% and applies to all Neo, Luxe, and Metal cardholders under the standard agreement. Any billing discrepancies can be reported within 30 days of statement generation.",
+      "sources": [
+        {
+          "pdf": "sample_3.pdf",
+          "page": 10,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q006: What is the foreign currency markup fee on the FinBase Metal card? (Card operational case 6)",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 9,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q001: What is the foreign currency markup on the FinBase Luxe card? (Card operational case 1)",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 21,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 2,
+          "section": "Section 1: Introduction and Card Tiers Overview",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q14",
+      "question": "How is the Minimum Amount Due calculated on a FinBase credit card?",
+      "answer": "The Minimum Amount Due (MAD) is calculated as **5% of the total outstanding balance or \u20b9250 (whichever is greater)**, plus all applicable taxes, EMI installments, and overdue amounts from prior cycles.\n\n*   **Tier Scope:** Applicable to Neo, Luxe, and Metal cardholders.\n*   **Notification:** Communicated via monthly e-statement and instant transaction SMS alert.\n*   **Dispute Window:** Cardholders may report billing discrepancies within **30 days** of statement generation.",
+      "sources": [
+        {
+          "pdf": "sample_3.pdf",
+          "page": 11,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q008: How is the Minimum Amount Due (MAD) calculated? (Card operational case 8)",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 11,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100) | Q009: What is the cash withdrawal fee from ATMs using a FinBase credit card? (Card operational case 9)",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 2,
+          "section": "Section 3: Billing Cycle, Grace Period, and Minimum Amount Due (MAD)",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q007: What is the minimum credit score required by FinBase for personal loans? (Operational case 7)",
+          "title": "FinBase Personal Loans Master Policy & Operational Manual"
+        },
+        {
+          "pdf": "sample_3.pdf",
+          "page": 21,
+          "section": "Section 23: Cardholder FAQ Directory (Items 1 - 100)",
+          "title": "FinBase Credit Cards Comprehensive Handbook & Cardholder Agreement"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q15",
+      "question": "What is the minimum balance required for a FinBase Digital Savings Account?",
+      "answer": "The FinBase Digital Savings Account has **no minimum balance requirement**. It operates on a **100% zero-balance structure**, meaning there is no Minimum Average Balance (MAB) requirement and **zero penalty** for maintaining a zero balance.",
+      "sources": [
+        {
+          "pdf": "sample_4.pdf",
+          "page": 9,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q001: What is the minimum balance required for a FinBase Digital Savings Account? (Operational inquiry 1)",
+          "title": "FinBase Digital Savings Accounts & Banking Operations Manual"
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 1,
+          "section": "Section 1: Account Features and Minimum Balance Terms",
+          "title": "FinBase Digital Savings Accounts & Banking Operations Manual"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q16",
+      "question": "What interest rate do I get if my savings account balance is 5,00,000?",
+      "answer": "If your savings account balance is \u20b95,00,000, you earn interest on a tiered basis:\n\n*   **First \u20b91,00,000:** Earns **3.50% p.a.**\n*   **Incremental \u20b94,00,000 (balance above \u20b91L):** Earns **6.00% p.a.**\n\nInterest is calculated on the daily closing balance and credited quarterly on March 31, June 30, September 30, and December 31.",
+      "sources": [
+        {
+          "pdf": "sample_4.pdf",
+          "page": 9,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q002: What interest rate do I get if my account balance is \u20b95,00,000? (Operational inquiry 2)",
+          "title": "FinBase Digital Savings Accounts & Banking Operations Manual"
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 9,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q003: What is the maximum interest rate offered on savings accounts? (Operational inquiry 3)",
+          "title": "FinBase Digital Savings Accounts & Banking Operations Manual"
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 2,
+          "section": "Section 2: Tiered Savings Account Interest Rate Slabs",
+          "title": "FinBase Digital Savings Accounts & Banking Operations Manual"
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 9,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q001: What is the minimum balance required for a FinBase Digital Savings Account? (Operational inquiry 1)",
+          "title": "FinBase Digital Savings Accounts & Banking Operations Manual"
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 10,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q007: When is savings account interest credited? (Operational inquiry 7)",
+          "title": "FinBase Digital Savings Accounts & Banking Operations Manual"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q17",
+      "question": "Are IMPS or NEFT fund transfers chargeable?",
+      "answer": "No, IMPS and NEFT fund transfers are **100% free** with zero transaction fees.\n\n*   **IMPS**: Free for all active account holders, up to \u20b95,00,000 per calendar day.\n*   **NEFT**: Completely free with zero transaction fees and no upper limit for Full-KYC accounts.",
+      "sources": [
+        {
+          "pdf": "sample_4.pdf",
+          "page": 9,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q005: Are IMPS or NEFT fund transfers chargeable? (Operational inquiry 5)",
+          "title": "FinBase Digital Savings Accounts & Banking Operations Manual"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q18",
+      "question": "What is the cost of a physical debit card?",
+      "answer": "The cost of a physical debit card is **\u20b9199 + GST** as a one-time issuance fee.\n\nThis fee is billed on the card anniversary and applies to the Retail savings tier (SAV-CAT-01).",
+      "sources": [
+        {
+          "pdf": "sample_4.pdf",
+          "page": 10,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q008: What is the cost of the virtual debit card? (Operational inquiry 8)",
+          "title": "FinBase Digital Savings Accounts & Banking Operations Manual"
+        },
+        {
+          "pdf": "sample_4.pdf",
+          "page": 10,
+          "section": "Section 23: Digital Savings Account FAQ Directory (Items 1 - 100) | Q009: Can I request a physical debit card? (Operational inquiry 9)",
+          "title": "FinBase Digital Savings Accounts & Banking Operations Manual"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q19",
+      "question": "What is the foreclosure charge if I close my personal loan in 18 months?",
+      "answer": "If you close your personal loan in 18 months, the applicable foreclosure charge is **3% of the outstanding principal balance plus 18% GST**.\n\nThis charge applies to all retail borrowers under loan tier code PL-02. Any deviation from this policy requires approval from a Risk Level 2 Underwriting Manager, with a credit review escalation SLA of 24 business hours.",
+      "sources": [
+        {
+          "pdf": "sample_5.pdf",
+          "page": 9,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q001: What is the foreclosure charge if I close my personal loan in 18 months? (Operational case 1)",
+          "title": "FinBase Personal Loans Master Policy & Operational Manual"
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 9,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q002: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 2)",
+          "title": "FinBase Personal Loans Master Policy & Operational Manual"
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q003: Can I close my personal loan within 3 months of getting it? (Operational case 3)",
+          "title": "FinBase Personal Loans Master Policy & Operational Manual"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q20",
+      "question": "What is the foreclosure charge if I close my personal loan after 26 months?",
+      "answer": "If you close your personal loan after 26 months, the applicable foreclosure charge is **1.5% of the outstanding principal plus 18% GST**.\n\nThis rate applies to all retail borrowers under loan tier code **PL-03**. Any deviation from this policy requires approval from a Risk Level 3 Underwriting Manager, with a credit review escalation SLA of 24 business hours.",
+      "sources": [
+        {
+          "pdf": "sample_5.pdf",
+          "page": 9,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q002: What is the foreclosure charge if I close my personal loan after 26 months? (Operational case 2)",
+          "title": "FinBase Personal Loans Master Policy & Operational Manual"
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 9,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q001: What is the foreclosure charge if I close my personal loan in 18 months? (Operational case 1)",
+          "title": "FinBase Personal Loans Master Policy & Operational Manual"
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q003: Can I close my personal loan within 3 months of getting it? (Operational case 3)",
+          "title": "FinBase Personal Loans Master Policy & Operational Manual"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q21",
+      "question": "Can I close my personal loan within 3 months of getting it?",
+      "answer": "No, you cannot close your personal loan within 3 months of getting it.\n\nUnder Section 4.2 of the FinBase Personal Loan Policy (Clause PL-REG-003), full foreclosure is strictly not permitted within the initial 6 months from the date of loan disbursal. Any deviation from this rule requires approval from the Risk Level 1 Underwriting Manager, with a credit review SLA of 24 business hours.",
+      "sources": [
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q003: Can I close my personal loan within 3 months of getting it? (Operational case 3)",
+          "title": "FinBase Personal Loans Master Policy & Operational Manual"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q22",
+      "question": "What is the minimum credit score required by FinBase for personal loans?",
+      "answer": "The minimum bureau credit score (CIBIL or Experian) required by FinBase for personal loans is **720**.\n\nThis requirement applies to all retail borrowers under loan tier code PL-04. Any deviation from this rule requires approval from a Risk Level 2 Underwriting Manager, with an escalation Service Level Agreement (SLA) of 24 business hours for credit review.",
+      "sources": [
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q007: What is the minimum credit score required by FinBase for personal loans? (Operational case 7)",
+          "title": "FinBase Personal Loans Master Policy & Operational Manual"
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 10,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q008: What is the maximum personal loan amount available at FinBase? (Operational case 8)",
+          "title": "FinBase Personal Loans Master Policy & Operational Manual"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q23",
+      "question": "What processing fee is charged on personal loan approval?",
+      "answer": "The processing fee charged on personal loan approval is **1.5% of the sanctioned loan amount**, subject to a **minimum of \u20b91,000** and a **maximum of \u20b915,000**.\n\nAdditionally, **18% GST** is applicable over the processing fee and is deducted upfront from the disbursed proceeds.\n\n*Note: Disbursal stamp duty and e-mandate registration fees (\u20b9150 to \u20b9400 depending on the state) are also borne by the borrower.*",
+      "sources": [
+        {
+          "pdf": "sample_5.pdf",
+          "page": 11,
+          "section": "Section 23: Comprehensive Personal Loans FAQ Directory (Items 1 - 100) | Q010: What processing fee is charged on loan approval? (Operational case 10)",
+          "title": "FinBase Personal Loans Master Policy & Operational Manual"
+        },
+        {
+          "pdf": "sample_5.pdf",
+          "page": 2,
+          "section": "Section 4: Interest Rate Mechanics & Processing Fees",
+          "title": "FinBase Personal Loans Master Policy & Operational Manual"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q24",
+      "question": "What are the operating hours for Video KYC agents?",
+      "answer": "Video KYC agents are available **Monday through Saturday from 9:00 AM to 8:00 PM IST**, excluding national holidays.",
+      "sources": [
+        {
+          "pdf": "sample_6.pdf",
+          "page": 8,
+          "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) | Q002: What are the operating hours for Video KYC agents? (Security case 2)",
+          "title": "FinBase KYC Verification, Compliance & Security Master Document"
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 2,
+          "section": "Section 3: Video KYC Process, Timings, and Prerequisites",
+          "title": "FinBase KYC Verification, Compliance & Security Master Document"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q25",
+      "question": "What Officially Valid Documents are accepted for KYC?",
+      "answer": "FinBase accepts the following 5 Officially Valid Documents (OVD) for KYC:\n\n1.  **Aadhaar Card** (via UIDAI DigiLocker OTP or masked paper e-Aadhaar).\n2.  **PAN Card** (Mandatory for credit cards, personal loans, and deposits exceeding \u20b950,000).\n3.  **Indian Passport** (Must be valid and unexpired).\n4.  **Driving License** (Smart card or verifiable DigiLocker document).\n5.  **Voter ID Card** (Issued by the Election Commission of India).\n\n*Reference: Section 2, Officially Valid Documents (OVD) Accepted.*",
+      "sources": [
+        {
+          "pdf": "sample_6.pdf",
+          "page": 9,
+          "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) | Q006: What Officially Valid Documents (OVD) are accepted for KYC? (Security case 6)",
+          "title": "FinBase KYC Verification, Compliance & Security Master Document"
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 8,
+          "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) | Q001: What documents are required to complete Video KYC verification? (Security case 1)",
+          "title": "FinBase KYC Verification, Compliance & Security Master Document"
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 2,
+          "section": "Section 2: Officially Valid Documents (OVD) Accepted",
+          "title": "FinBase KYC Verification, Compliance & Security Master Document"
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 1,
+          "section": "Document Header",
+          "title": "FinBase KYC Verification, Compliance & Security Master Document"
+        },
+        {
+          "pdf": "sample_6.pdf",
+          "page": 25,
+          "section": "Section KYC-EXT-001: Extended Operational Protocol 1",
+          "title": "FinBase KYC Verification, Compliance & Security Master Document"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q26",
+      "question": "What is the customer liability if fraud is reported within 3 days?",
+      "answer": "If third-party electronic fraud is reported within 3 calendar days of receiving the transaction alert, customers are entitled to **Zero Liability (100% refund)**.\n\nThis protection applies under the following conditions:\n*   The fraud must be reported within 3 calendar days of receiving the transaction alert.\n*   The unauthorized transaction must not be due to contributory negligence, fraud, or deficiency on the part of FinBase.\n\nIf the fraud is reported between 4 to 7 calendar days, the liability is capped at \u20b95,000 (or the transaction value, whichever is lower).",
+      "sources": [
+        {
+          "pdf": "sample_6.pdf",
+          "page": 8,
+          "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) | Q004: What is the customer liability policy if fraud is reported within 3 days? (Security case 4)",
+          "title": "FinBase KYC Verification, Compliance & Security Master Document"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q27",
+      "question": "When is Two-Factor Authentication mandatory?",
+      "answer": "Two-Factor Authentication (2FA) is mandatory for all outward fund transfers and card transactions exceeding **\u20b92,000**.\n\nThis requirement is enforced under:\n*   **Section 7** of the KYC & Security Manual (Clause SEC-POL-010).\n*   **Standards 10.2, 12.2, and 20.2** of the Information Security Architecture & Telemetry Standards.",
+      "sources": [
+        {
+          "pdf": "sample_6.pdf",
+          "page": 9,
+          "section": "Section 23: KYC & Security FAQ Directory (Items 1 - 100) | Q010: When is Two-Factor Authentication (2FA) mandatory? (Security case 10)",
+          "title": "FinBase KYC Verification, Compliance & Security Master Document"
+        }
+      ],
+      "grounded": true,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": false,
+      "answerable": true
+    },
+    {
+      "id": "q28",
+      "question": "Does FinBase provide a home loan with a 30-year tenure?",
+      "answer": "I couldn't find this information in the FinBase knowledge base. Please contact FinBase customer support for clarification.",
+      "sources": [],
+      "grounded": false,
+      "correctness": 1.0,
+      "citation_ok": true,
+      "abstained": true,
+      "answerable": false
+    }
+  ]
+}

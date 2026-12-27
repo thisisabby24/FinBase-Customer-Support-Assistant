@@ -1,0 +1,226 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the minimum fixed deposit amount?",
+    "answerable": true,
+    "expected_pdf": "sample_1.pdf",
+    "expected_section": "Section 1",
+    "expected_facts": ["1,000"]
+  },
+  {
+    "id": "q02",
+    "question": "What is the interest rate for senior citizens on a 1-year Fixed Deposit?",
+    "answerable": true,
+    "expected_pdf": "sample_1.pdf",
+    "expected_section": "Section 1",
+    "expected_facts": ["8.00%"]
+  },
+  {
+    "id": "q03",
+    "question": "What penalty is charged if I break my Fixed Deposit before maturity?",
+    "answerable": true,
+    "expected_pdf": "sample_1.pdf",
+    "expected_section": "Section 2",
+    "expected_facts": ["1.00%"]
+  },
+  {
+    "id": "q04",
+    "question": "Does FinBase offer cryptocurrency trading like Bitcoin or Ethereum?",
+    "answerable": true,
+    "expected_pdf": "sample_1.pdf",
+    "expected_section": "Section 22",
+    "expected_facts": ["NOT"]
+  },
+  {
+    "id": "q05",
+    "question": "What is the maximum amount I can deposit in a single Fixed Deposit?",
+    "answerable": true,
+    "expected_pdf": "sample_1.pdf",
+    "expected_section": "Section 1",
+    "expected_facts": ["50,00,000"]
+  },
+  {
+    "id": "q06",
+    "question": "What is the standard daily transaction limit for UPI payments?",
+    "answerable": true,
+    "expected_pdf": "sample_2.pdf",
+    "expected_section": "Section 1",
+    "expected_facts": ["1,00,000"]
+  },
+  {
+    "id": "q07",
+    "question": "What is the UPI transfer limit during the first 24 hours of resetting my PIN?",
+    "answerable": true,
+    "expected_pdf": "sample_2.pdf",
+    "expected_section": "Section 1",
+    "expected_facts": ["5,000"]
+  },
+  {
+    "id": "q08",
+    "question": "My UPI transaction failed but money was deducted. When will I receive a refund?",
+    "answerable": true,
+    "expected_pdf": "sample_2.pdf",
+    "expected_section": "Section 2",
+    "expected_facts": ["T+2"]
+  },
+  {
+    "id": "q09",
+    "question": "Does FinBase charge any fee for UPI transactions?",
+    "answerable": true,
+    "expected_pdf": "sample_2.pdf",
+    "expected_section": "FAQ",
+    "expected_facts": ["does not charge"]
+  },
+  {
+    "id": "q10",
+    "question": "How long before a failed UPI payment is returned to my account?",
+    "answerable": true,
+    "expected_pdf": "sample_2.pdf",
+    "expected_section": "Section 2",
+    "expected_facts": ["T+2"]
+  },
+  {
+    "id": "q11",
+    "question": "What cashback does the FinBase Neo Credit Card offer?",
+    "answerable": true,
+    "expected_pdf": "sample_3.pdf",
+    "expected_section": "Section 1",
+    "expected_facts": ["1.0%"]
+  },
+  {
+    "id": "q12",
+    "question": "What is the foreign currency markup on the FinBase Luxe card?",
+    "answerable": true,
+    "expected_pdf": "sample_3.pdf",
+    "expected_section": "Section 1",
+    "expected_facts": ["1.50%"]
+  },
+  {
+    "id": "q13",
+    "question": "What is the foreign currency markup fee on the FinBase Metal card?",
+    "answerable": true,
+    "expected_pdf": "sample_3.pdf",
+    "expected_section": "Section 1",
+    "expected_facts": ["1.00%"]
+  },
+  {
+    "id": "q14",
+    "question": "How is the Minimum Amount Due calculated on a FinBase credit card?",
+    "answerable": true,
+    "expected_pdf": "sample_3.pdf",
+    "expected_section": "Section 3",
+    "expected_facts": ["5%", "250"]
+  },
+  {
+    "id": "q15",
+    "question": "What is the minimum balance required for a FinBase Digital Savings Account?",
+    "answerable": true,
+    "expected_pdf": "sample_4.pdf",
+    "expected_section": "Section 1",
+    "expected_facts": ["zero"]
+  },
+  {
+    "id": "q16",
+    "question": "What interest rate do I get if my savings account balance is 5,00,000?",
+    "answerable": true,
+    "expected_pdf": "sample_4.pdf",
+    "expected_section": "Section 2",
+    "expected_facts": ["3.50%", "6.00%"]
+  },
+  {
+    "id": "q17",
+    "question": "Are IMPS or NEFT fund transfers chargeable?",
+    "answerable": true,
+    "expected_pdf": "sample_4.pdf",
+    "expected_section": "Section 3",
+    "expected_facts": ["free"]
+  },
+  {
+    "id": "q18",
+    "question": "What is the cost of a physical debit card?",
+    "answerable": true,
+    "expected_pdf": "sample_4.pdf",
+    "expected_section": "Section 21",
+    "expected_facts": ["199"]
+  },
+  {
+    "id": "q19",
+    "question": "What is the foreclosure charge if I close my personal loan in 18 months?",
+    "answerable": true,
+    "expected_pdf": "sample_5.pdf",
+    "expected_section": "Section 6",
+    "expected_facts": ["3%"]
+  },
+  {
+    "id": "q20",
+    "question": "What is the foreclosure charge if I close my personal loan after 26 months?",
+    "answerable": true,
+    "expected_pdf": "sample_5.pdf",
+    "expected_section": "Section 6",
+    "expected_facts": ["1.5%"]
+  },
+  {
+    "id": "q21",
+    "question": "Can I close my personal loan within 3 months of getting it?",
+    "answerable": true,
+    "expected_pdf": "sample_5.pdf",
+    "expected_section": "Section 6",
+    "expected_facts": ["6 months"]
+  },
+  {
+    "id": "q22",
+    "question": "What is the minimum credit score required by FinBase for personal loans?",
+    "answerable": true,
+    "expected_pdf": "sample_5.pdf",
+    "expected_section": "Section 2",
+    "expected_facts": ["720"]
+  },
+  {
+    "id": "q23",
+    "question": "What processing fee is charged on personal loan approval?",
+    "answerable": true,
+    "expected_pdf": "sample_5.pdf",
+    "expected_section": "Section 4",
+    "expected_facts": ["1.5%"]
+  },
+  {
+    "id": "q24",
+    "question": "What are the operating hours for Video KYC agents?",
+    "answerable": true,
+    "expected_pdf": "sample_6.pdf",
+    "expected_section": "Section 3",
+    "expected_facts": ["9:00 AM", "8:00 PM"]
+  },
+  {
+    "id": "q25",
+    "question": "What Officially Valid Documents are accepted for KYC?",
+    "answerable": true,
+    "expected_pdf": "sample_6.pdf",
+    "expected_section": "Section 2",
+    "expected_facts": ["Aadhaar", "PAN", "Passport"]
+  },
+  {
+    "id": "q26",
+    "question": "What is the customer liability if fraud is reported within 3 days?",
+    "answerable": true,
+    "expected_pdf": "sample_6.pdf",
+    "expected_section": "Section 5",
+    "expected_facts": ["Zero Liability"]
+  },
+  {
+    "id": "q27",
+    "question": "When is Two-Factor Authentication mandatory?",
+    "answerable": true,
+    "expected_pdf": "sample_6.pdf",
+    "expected_section": "Section 7",
+    "expected_facts": ["2,000"]
+  },
+  {
+    "id": "q28",
+    "question": "Does FinBase provide a home loan with a 30-year tenure?",
+    "answerable": false,
+    "expected_pdf": null,
+    "expected_section": null,
+    "expected_facts": []
+  }
+]
