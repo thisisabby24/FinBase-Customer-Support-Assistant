@@ -1,9 +1,6 @@
 fastapi==0.136.1
 uvicorn==0.47.0
 pymupdf==2.3
-chromadb==1.5.9
-onnxruntime==1.32.0
-tokenizers==0.23.3
 python-dotenv==1.2.1
 pydantic==2.14.4
 pydantic-settings==2.14.1

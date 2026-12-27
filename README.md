@@ -9,8 +9,7 @@ flowchart LR
   PDFs[Six FinBase PDFs] --> Extract[PyMuPDF extract]
   Extract --> Clean[Clean and restore currency]
   Clean --> Chunk[Section and FAQ chunks]
-  Chunk --> Embed[MiniLM embeddings]
-  Embed --> Store[ChromaDB persistent]
+  Chunk --> Store[SQLite FTS5 BM25]
   User[React Vite UI] --> API[FastAPI]
   API --> Store
   Store --> Prompt[Grounded prompt]
@@ -19,7 +18,7 @@ flowchart LR
   API --> User
 ```
 
-Query flow: user question → optional follow-up rewrite → Chroma retrieval → relevance/abstention check → LLM answer from retrieved context → citations from chunk metadata.
+Query flow: user question → optional follow-up rewrite → SQLite FTS5 BM25 retrieval → relevance/abstention check → LLM answer from retrieved context → citations from chunk metadata.
 
 ## Dataset
 
@@ -41,12 +40,11 @@ All six documents are effective 1 October 2026. Each file has unique policy sect
 1. **Load.** Copy the six PDFs and extract every page with PyMuPDF.
 2. **Clean.** Normalize whitespace and restore the rupee glyph. PDF extraction maps the missing currency symbol to `I` before digits; amounts themselves are unchanged.
 3. **Chunk.** Split on section headings and FAQ items so each FAQ keeps its question and answer. Near-duplicate repeated sections and FAQs are dropped when the fingerprint matches.
-4. **Embed.** ONNX `all-MiniLM-L6-v2` embeds both documents and queries as 384-dimensional cosine vectors.
-5. **Store.** ChromaDB persists vectors in `backend/chroma_db/` with cosine distance. Metadata stored with each chunk: PDF filename, title, page, section, category, and document code.
-6. **Retrieve.** Top 5 chunks after a keyword-overlap rerank of a wider candidate set.
-7. **Abstain.** If the best hit is too distant, or query-term coverage in the retrieved text is below 0.70, the API returns a not-found response.
-8. **Generate.** The LLM is instructed to answer only from retrieved context, preserve numbers and conditions, surface both sides of a conflict, and reply `INSUFFICIENT_CONTEXT` when the passages do not contain the answer.
-9. **Cite.** Sources are built from retrieved metadata, not from the model.
+4. **Store.** SQLite FTS5 indexes each chunk with its original text and metadata: PDF filename, title, page, section, category, and document code. The index file is `backend/kb.sqlite`.
+5. **Retrieve.** SQLite BM25 ranks matching chunks. The top 5 are kept after a keyword-overlap rerank of a wider candidate set.
+6. **Abstain.** If the best BM25 score is below `RELEVANCE_MIN_BM25`, or query-term coverage in the retrieved text is below 0.70, the API returns a not-found response.
+7. **Generate.** Gemini answers only from retrieved context, preserves numbers and conditions, surfaces both sides of a conflict, and replies `INSUFFICIENT_CONTEXT` when the passages do not contain the answer.
+8. **Cite.** Sources are built from retrieved metadata, not from the model.
 
 Follow-up questions such as “What about senior citizens?” are rewritten with the previous user question, then retrieved again. Conversation history is kept in memory by `conversation_id` and is used only to interpret the follow-up.
 
@@ -54,9 +52,8 @@ Follow-up questions such as “What about senior citizens?” are rewritten with
 
 - FastAPI keeps the API small and typed.
 - PyMuPDF extracts page-level text needed for citations.
-- ONNX MiniLM is local, small, and sufficient for this closed corpus.
-- ChromaDB provides persistent local vector search without a hosted database.
-- The LLM provider, model, and key come from environment variables. Deployment uses Gemini; Ollama remains available for local use.
+- SQLite FTS5 with BM25 is built into Python, stays well under Render Free memory, and is rebuilt from the six PDFs after a restart.
+- Gemini is used only for answer generation. The LLM provider, model, and key come from environment variables. Ollama remains available for local use.
 - React + Vite provides a customer-facing chat UI separate from the API.
 
 ## API
@@ -108,7 +105,7 @@ Empty questions return HTTP 422. LLM failures return HTTP 502.
 
 ## Local setup
 
-Python 3.11 and Node.js are required. Copy `backend/.env.example` to `backend/.env`, then set `LLM_PROVIDER=gemini` and `LLM_API_KEY`. Keep `EMBEDDING_MODEL=onnx-all-MiniLM-L6-v2`. Ollama can still be used locally.
+Python 3.11 and Node.js are required. Copy `backend/.env.example` to `backend/.env`, then set `LLM_PROVIDER=gemini` and `LLM_API_KEY`. Keep `SQLITE_PATH=./kb.sqlite`. Ollama can still be used locally.
 
 ### Backend
 
@@ -121,7 +118,7 @@ copy .env.example .env
 python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
-On startup the API indexes the six PDFs into ChromaDB if the collection is empty or the stored embedding-model metadata does not match.
+On startup the API extracts and indexes the six PDFs into SQLite FTS5 if the index is missing, empty, or the PDF fingerprint does not match. Render Free disks are ephemeral, so each restart rebuilds the index automatically.
 
 ### Frontend
 
@@ -144,11 +141,11 @@ Backend (`backend/.env`):
 | `LLM_API_KEY` | Required for Gemini or OpenAI |
 | `LLM_MODEL` | Model name, for example `gemini-3.8-flash` or `qwen3.5-text:4b` |
 | `OLLAMA_BASE_URL` | Local Ollama URL |
-| `EMBEDDING_MODEL` | ONNX MiniLM embedding model id |
-| `CHROMA_PATH` | Persistent Chroma directory |
+| `SQLITE_PATH` | SQLite FTS5 index file |
 | `PDF_DIR` | Directory containing the six PDFs |
 | `TOP_K` | Retrieved chunks per question |
-| `RELEVANCE_MAX_DISTANCE` | Abstention distance threshold |
+| `RELEVANCE_MIN_BM25` | Minimum BM25 score required to answer |
+| `LEXICAL_COVERAGE_MIN` | Minimum query-term coverage in retrieved text |
 | `CORS_ORIGINS` | Comma-separated allowed frontend origins |
 
 Frontend (`frontend/.env`):
@@ -222,10 +219,10 @@ uvicorn app.main:app --host 0.0.0.0 --port $PORT
 
 Set these on the host:
 
-- Backend: `LLM_PROVIDER=gemini`, `LLM_MODEL=gemini-3.8-flash`, `LLM_API_KEY`, `EMBEDDING_MODEL=onnx-all-MiniLM-L6-v2`, `CORS_ORIGINS` (the public frontend URL)
+- Backend: `LLM_PROVIDER=gemini`, `LLM_MODEL=gemini-3.8-flash`, `LLM_API_KEY`, `SQLITE_PATH=./kb.sqlite`, `CORS_ORIGINS` (the public frontend URL)
 - Frontend: `VITE_API_BASE_URL` (the public API URL)
 
-On API startup, Chroma is rebuilt from the PDFs if the collection is empty or the embedding-model metadata does not match. After deploy, confirm `/api/health` lists all six PDFs and that `/api/chat` still answers after a restart.
+On API startup, the SQLite FTS5 index is rebuilt from the PDFs if it is missing, empty, or stale. After deploy, confirm `/api/health` lists all six PDFs and that `/api/chat` still answers after a restart.
 
 A public URL is preferred for submission. If host credentials are not available in this workspace, deploy with the Render settings above and paste the live URLs into the submission section.
 
@@ -235,12 +232,13 @@ A public URL is preferred for submission. If host credentials are not available 
 - Some policy amounts are truncated in the source PDFs and are not completed from outside knowledge.
 - Conversation memory is in-process and resets when the API restarts.
 - Local Ollama generation quality depends on the configured model.
-- Chroma data is local to the running instance unless a persistent disk is attached.
+- The SQLite index is local to the running instance and is rebuilt from the PDFs after a Render restart.
+- Retrieval is lexical BM25, so questions that share only generic words with unrelated policies must still pass the coverage and BM25 abstention checks.
 
 ## Future improvements
 
 - Persist conversations outside process memory
-- Add a hosted embedding/LLM option for always-on public demos
+- Add a hosted LLM option for always-on public demos
 - Expand the evaluation set with more conflict-sensitive questions
 
 ## Submission
@@ -252,4 +250,4 @@ A public URL is preferred for submission. If host credentials are not available 
 
 Google Drive folder plan: create a folder named `ARTH-FinBase-Assignment-Submission`, upload the 5-minute demo video and any files that should not live only on GitHub, then share a view link and paste it above.
 
-Do not commit secrets. `.env`, `node_modules`, virtualenvs, and `backend/chroma_db` are gitignored.
+Do not commit secrets. `.env`, `node_modules`, virtualenvs, and `backend/kb.sqlite` are gitignored.

@@ -5,7 +5,7 @@ from pydantic import BaseModel, Field
 
 from app.services.llm import LLMError
 from app.services.rag import answer_question
-from app.services.vector_store import get_collection
+from app.services.sqlite_store import chunk_count, indexed_pdfs
 
 router = APIRouter()
 logger = logging.getLogger(__name__)
@@ -32,13 +32,10 @@ class ChatResponse(BaseModel):
 
 @router.get("/health")
 def health() -> dict:
-    collection = get_collection()
-    metadatas = collection.get(include=["metadatas"]).get("metadatas") or []
-    pdfs = sorted({item.get("pdf") for item in metadatas if item and item.get("pdf")})
     return {
         "status": "ok",
-        "chunks": collection.count(),
-        "pdfs": pdfs,
+        "chunks": chunk_count(),
+        "pdfs": indexed_pdfs(),
     }
 
 

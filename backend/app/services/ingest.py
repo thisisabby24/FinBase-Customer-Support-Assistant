@@ -7,8 +7,14 @@ from pathlib import Path
 import pymupdf
 
 from app.core.config import get_settings
-from app.services.embeddings import embed_texts
-from app.services.vector_store import collection_is_compatible, get_collection, reset_collection
+from app.services.sqlite_store import (
+    chunk_count,
+    corpus_fingerprint,
+    indexed_pdfs,
+    index_is_ready,
+    replace_chunks,
+    reset_index,
+)
 
 DOCUMENTS = {
     "sample_1.pdf": {
@@ -186,14 +192,15 @@ def extract_pdf_chunks(pdf_path: Path) -> list[dict]:
 def ingest_all(force: bool = False) -> dict:
     settings = get_settings()
     pdf_dir = settings.pdf_directory
-    collection = get_collection()
-    existing = collection.count()
-    if existing > 0 and not force and collection_is_compatible(collection):
-        pdfs = sorted({m.get("pdf") for m in collection.get(include=["metadatas"])["metadatas"]})
-        return {"status": "already_indexed", "chunks": existing, "pdfs": pdfs}
+    fingerprint = corpus_fingerprint(pdf_dir, list(DOCUMENTS))
+    if not force and index_is_ready(fingerprint):
+        return {
+            "status": "already_indexed",
+            "chunks": chunk_count(),
+            "pdfs": indexed_pdfs(),
+        }
 
-    reset_collection()
-    collection = get_collection()
+    reset_index()
     all_records: list[dict] = []
     missing = [name for name in DOCUMENTS if not (pdf_dir / name).exists()]
     if missing:
@@ -205,13 +212,7 @@ def ingest_all(force: bool = False) -> dict:
     if not all_records:
         raise RuntimeError("No chunks extracted from the supplied PDFs.")
 
-    embeddings = embed_texts([record["text"] for record in all_records])
-    collection.add(
-        ids=[record["id"] for record in all_records],
-        documents=[record["text"] for record in all_records],
-        metadatas=[record["metadata"] for record in all_records],
-        embeddings=embeddings,
-    )
+    replace_chunks(all_records, fingerprint)
     pdfs = sorted({record["metadata"]["pdf"] for record in all_records})
     return {"status": "indexed", "chunks": len(all_records), "pdfs": pdfs}
 

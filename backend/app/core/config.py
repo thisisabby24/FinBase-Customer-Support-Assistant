@@ -18,12 +18,11 @@ class Settings(BaseSettings):
     llm_model: str = "gemini-3.8-flash"
     ollama_base_url: str = "http://127.0.0.1:11434"
 
-    embedding_model: str = "onnx-all-MiniLM-L6-v2"
-    chroma_path: str = str(BACKEND_DIR / "chroma_db")
+    sqlite_path: str = str(BACKEND_DIR / "kb.sqlite")
     pdf_dir: str = str(BACKEND_DIR / "data" / "pdfs")
-    collection_name: str = "finbase_kb"
     top_k: int = 5
-    relevance_max_distance: float = 0.72
+    relevance_min_bm25: float = 2.0
+    lexical_coverage_min: float = 0.70
     cors_origins: str = "http://localhost:5173,http://127.0.0.1:5173"
 
     @property
@@ -31,8 +30,8 @@ class Settings(BaseSettings):
         return [item.strip() for item in self.cors_origins.split(",") if item.strip()]
 
     @property
-    def chroma_dir(self) -> Path:
-        path = Path(self.chroma_path)
+    def sqlite_file(self) -> Path:
+        path = Path(self.sqlite_path)
         if not path.is_absolute():
             path = BACKEND_DIR / path
         return path

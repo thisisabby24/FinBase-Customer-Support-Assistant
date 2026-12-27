@@ -5,9 +5,8 @@ import uuid
 from collections import defaultdict
 
 from app.core.config import get_settings
-from app.services.embeddings import embed_query
 from app.services.llm import LLMError, generate_answer
-from app.services.vector_store import get_collection
+from app.services.sqlite_store import chunk_count, corpus_has_term, search
 
 CONVERSATIONS: dict[str, list[dict]] = defaultdict(list)
 FOLLOWUP_RE = re.compile(
@@ -52,36 +51,51 @@ def rewrite_followup(question: str, history: list[dict]) -> str:
 def retrieve(query: str, top_k: int | None = None) -> list[dict]:
     settings = get_settings()
     k = top_k or settings.top_k
-    collection = get_collection()
-    if collection.count() == 0:
+    if chunk_count() == 0:
         return []
-    embedding = embed_query(query)
-    result = collection.query(
-        query_embeddings=[embedding],
-        n_results=min(max(k * 2, k), max(collection.count(), 1)),
-        include=["documents", "metadatas", "distances"],
-    )
+    candidates = search(query, limit=min(max(k * 5, 25), max(chunk_count(), 1)))
+    query_tokens = re.findall(r"[a-z0-9]+", query.lower())
+    query_terms = [
+        token
+        for token in query_tokens
+        if len(token) >= 4 and token not in STOPWORDS
+    ]
+    query_bigrams = [
+        f"{left} {right}"
+        for left, right in zip(query_tokens, query_tokens[1:])
+        if left not in STOPWORDS and right not in STOPWORDS
+    ]
     hits: list[dict] = []
-    documents = result.get("documents", [[]])[0]
-    metadatas = result.get("metadatas", [[]])[0]
-    distances = result.get("distances", [[]])[0]
-    query_terms = {token for token in re.findall(r"[a-z0-9]+", query.lower()) if len(token) > 2}
-
-    for text, metadata, distance in zip(documents, metadatas, distances):
-        overlap = 0
-        haystack = f"{text} {metadata.get('section', '')} {metadata.get('category', '')}".lower()
+    for hit in candidates:
+        haystack = (hit["text"] or "").lower()
+        overlap = 0.0
         if query_terms:
             overlap = sum(1 for term in query_terms if term in haystack) / len(query_terms)
-        score = (1.0 - float(distance)) + (0.15 * overlap)
+        phrases = sum(1 for phrase in query_bigrams if phrase in haystack)
+        polarity = 0
+        if "minimum" in query_tokens and "minimum" in haystack:
+            polarity += 1
+        if "maximum" in query_tokens and "maximum" in haystack:
+            polarity += 1
+        if "minimum" in query_tokens and "deposit" in query_tokens and "minimum deposit" in haystack:
+            polarity += 1
+        score = (10.0 * overlap) + (3.0 * phrases) + (4.0 * polarity) + float(hit["score"])
         hits.append(
             {
-                "text": text,
-                "metadata": metadata,
-                "distance": float(distance),
+                "text": hit["text"],
+                "metadata": hit["metadata"],
+                "bm25": float(hit["bm25"]),
+                "distance": float(hit["distance"]),
+                "overlap": overlap,
+                "phrases": phrases,
+                "polarity": polarity,
                 "score": score,
             }
         )
-    hits.sort(key=lambda item: item["score"], reverse=True)
+    hits.sort(
+        key=lambda item: (item["overlap"] + (0.2 * item["polarity"]), item["phrases"], item["score"]),
+        reverse=True,
+    )
     return hits[:k]
 
 
@@ -90,8 +104,13 @@ def unique_sources(hits: list[dict]) -> list[dict]:
     seen: set[tuple] = set()
     if not hits:
         return sources
-    best = min(hit["distance"] for hit in hits)
-    cited_hits = [hit for hit in hits if hit["distance"] <= best + 0.20] or hits
+    best_overlap = max(hit.get("overlap", 0.0) for hit in hits)
+    best_pdf = hits[0]["metadata"].get("pdf")
+    cited_hits = [
+        hit
+        for hit in hits
+        if hit["metadata"].get("pdf") == best_pdf and hit.get("overlap", 0.0) >= best_overlap - 0.15
+    ] or hits
     for hit in cited_hits:
         metadata = hit["metadata"]
         key = (metadata.get("pdf"), metadata.get("page"), metadata.get("section"))
@@ -114,6 +133,7 @@ STOPWORDS = {
     "that", "this", "your", "about", "will", "would", "could", "should", "there",
     "their", "them", "then", "than", "into", "over", "after", "before", "using",
     "please", "need", "want", "tell", "give", "much", "many", "does", "offer",
+    "long", "time", "just", "also", "like",
 }
 
 
@@ -130,14 +150,27 @@ def lexical_coverage(query: str, hits: list[dict]) -> float:
     return matched / len(tokens)
 
 
-def is_relevant(hits: list[dict], query: str = "") -> bool:
+def unknown_query_terms(query: str) -> list[str]:
+    missing = []
+    for token in re.findall(r"[a-z0-9]+", query.lower()):
+        if len(token) < 4 or token in STOPWORDS:
+            continue
+        if not corpus_has_term(token):
+            missing.append(token)
+    return missing
+
+
+def is_relevant(hits: list[dict], query: str = "", original_question: str = "") -> bool:
     settings = get_settings()
     if not hits:
         return False
-    best = min(hit["distance"] for hit in hits)
-    if best > settings.relevance_max_distance:
+    best_bm25 = max(-float(hit.get("bm25", 0.0)) for hit in hits)
+    if best_bm25 < settings.relevance_min_bm25:
         return False
-    if query and lexical_coverage(query, hits) < 0.7:
+    check_query = original_question or query
+    if check_query and unknown_query_terms(check_query):
+        return False
+    if query and lexical_coverage(query, hits) < settings.lexical_coverage_min:
         return False
     return True
 
@@ -167,9 +200,17 @@ def answer_question(question: str, conversation_id: str | None = None) -> dict:
     conversation_id = conversation_id or str(uuid.uuid4())
     history = CONVERSATIONS[conversation_id]
     standalone = rewrite_followup(question, history)
-    hits = retrieve(standalone)
+    if standalone != question and not FOLLOWUP_RE.search(question.strip()):
+        original_hits = retrieve(question)
+        if is_relevant(original_hits, question, original_question=question):
+            standalone = question
+            hits = original_hits
+        else:
+            hits = retrieve(standalone)
+    else:
+        hits = retrieve(standalone)
 
-    if not is_relevant(hits, standalone):
+    if not is_relevant(hits, standalone, original_question=question):
         payload = {
             "answer": NOT_FOUND_MESSAGE,
             "sources": [],
