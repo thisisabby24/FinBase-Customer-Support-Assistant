@@ -8,7 +8,7 @@ import pymupdf
 
 from app.core.config import get_settings
 from app.services.embeddings import embed_texts
-from app.services.vector_store import get_collection, reset_collection
+from app.services.vector_store import collection_is_compatible, get_collection, reset_collection
 
 DOCUMENTS = {
     "sample_1.pdf": {
@@ -188,7 +188,7 @@ def ingest_all(force: bool = False) -> dict:
     pdf_dir = settings.pdf_directory
     collection = get_collection()
     existing = collection.count()
-    if existing > 0 and not force:
+    if existing > 0 and not force and collection_is_compatible(collection):
         pdfs = sorted({m.get("pdf") for m in collection.get(include=["metadatas"])["metadatas"]})
         return {"status": "already_indexed", "chunks": existing, "pdfs": pdfs}
 

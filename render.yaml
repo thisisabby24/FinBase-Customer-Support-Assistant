@@ -15,7 +15,7 @@ services:
       - key: LLM_MODEL
         value: gemini-3.8-flash
       - key: EMBEDDING_MODEL
-        value: sentence-transformers/all-MiniLM-L6-v2
+        value: onnx-all-MiniLM-L6-v2
       - key: CHROMA_PATH
         value: ./chroma_db
       - key: PDF_DIR

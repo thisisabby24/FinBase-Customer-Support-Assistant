@@ -1,20 +1,29 @@
 from functools import lru_cache
 
-from sentence_transformers import SentenceTransformer
+from chromadb.utils.embedding_functions.onnx_mini_lm_l6_v2 import ONNXMiniLM_L6_V2
 
-from app.core.config import get_settings
+EMBEDDING_DIM = 384
+EMBEDDING_MODEL_ID = "onnx-all-MiniLM-L6-v2"
 
 
 @lru_cache
-def get_embedding_model() -> SentenceTransformer:
-    settings = get_settings()
-    return SentenceTransformer(settings.embedding_model)
+def get_embedding_model() -> ONNXMiniLM_L6_V2:
+    return ONNXMiniLM_L6_V2()
 
 
 def embed_texts(texts: list[str]) -> list[list[float]]:
-    model = get_embedding_model()
-    vectors = model.encode(texts, normalize_embeddings=True, show_progress_bar=False)
-    return [vector.tolist() for vector in vectors]
+    if not texts:
+        return []
+    vectors = get_embedding_model()(texts)
+    embeddings: list[list[float]] = []
+    for vector in vectors:
+        values = [float(value) for value in vector]
+        if len(values) != EMBEDDING_DIM:
+            raise RuntimeError(
+                f"Expected {EMBEDDING_DIM}-dimensional embeddings, got {len(values)}."
+            )
+        embeddings.append(values)
+    return embeddings
 
 
 def embed_query(text: str) -> list[float]:

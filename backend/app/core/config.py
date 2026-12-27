@@ -18,7 +18,7 @@ class Settings(BaseSettings):
     llm_model: str = "gemini-3.8-flash"
     ollama_base_url: str = "http://127.0.0.1:11434"
 
-    embedding_model: str = "sentence-transformers/all-MiniLM-L6-v2"
+    embedding_model: str = "onnx-all-MiniLM-L6-v2"
     chroma_path: str = str(BACKEND_DIR / "chroma_db")
     pdf_dir: str = str(BACKEND_DIR / "data" / "pdfs")
     collection_name: str = "finbase_kb"
